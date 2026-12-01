@@ -1,6 +1,6 @@
 # HTML-4: Finley's site
 **By:** fflanagan@zagmail.gonzaga.edu
-**Live site:** https://finflan.github.io/bmis235-html-3/
+**Live site:** https://finflan.github.io/bmis235-html-4/
 
 ## My path
 Path 1 · By hand, so I can learn how to design my own webpage
