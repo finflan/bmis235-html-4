@@ -1,15 +1,11 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: Finley's site
+**By:** fflanagan@zagmail.gonzaga.edu
+**Live site:** https://finflan.github.io/bmis235-html-3/
 
-**Name:** Finley Flanagan
-**GU username:** fflanagan@zagmail.gonzaga.edu
+## My path
+Path 1 · By hand, so I can learn how to design my own webpage
 
-My live page: https://finflan.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** A page for my roommates, a title page, questions, and answers.
+**AI made:** nothing
+**I checked it by:** going through each button and making sure it leads me to the right page and works
